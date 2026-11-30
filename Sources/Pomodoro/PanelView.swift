@@ -187,6 +187,8 @@ private struct SettingsCard: View {
             toggle("Auto-start breaks", isOn: $timer.settings.autoStartBreaks)
             toggle("Auto-start work", isOn: $timer.settings.autoStartWork)
             Spacer(minLength: 0)
+            Text("⌃⌥P start / pause  ·  ⌃⌥K skip  ·  from any app")
+                .font(.caption2).opacity(0.4).frame(maxWidth: .infinity, alignment: .leading)
             HStack {
                 Text("Best streak \(timer.bestStreak())  ·  week \(timer.sessions(thisWeek: Date()))")
                     .font(.caption).foregroundStyle(.secondary)
