@@ -75,3 +75,7 @@ Project layout:
 - `Info.plist`, `Makefile`: turn the build into `Pomodoro.app`.
 
 To change the built-in presets, edit `Preset.builtIn` in `PomodoroTimer.swift` and rebuild.
+
+## License
+
+[MIT](LICENSE)
