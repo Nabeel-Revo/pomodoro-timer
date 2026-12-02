@@ -1,3 +1,5 @@
+<img src="docs/icon.png" width="96" alt="Pomodoro app icon">
+
 # Pomodoro
 
 A small, native Pomodoro timer that lives in your Mac's menu bar. Built with SwiftUI. No account, no network, no dependencies, about 17 MB of memory.
@@ -72,7 +74,7 @@ Project layout:
 - `Sources/Pomodoro/PanelView.swift`: the drop-down panel and Settings card.
 - `Sources/Pomodoro/PomodoroApp.swift`: app entry, global hotkeys, idle prompt, notifications.
 - `Tests/PomodoroTests/`: tests for the timer logic.
-- `Info.plist`, `Makefile`: turn the build into `Pomodoro.app`.
+- `Info.plist`, `AppIcon.icns`, `Makefile`: turn the build into `Pomodoro.app`.
 
 To change the built-in presets, edit `Preset.builtIn` in `PomodoroTimer.swift` and rebuild.
 

@@ -14,6 +14,8 @@ app:
 	mkdir -p $(APP)/Contents/MacOS
 	cp .build/release/Pomodoro $(APP)/Contents/MacOS/
 	cp Info.plist $(APP)/Contents/
+	mkdir -p $(APP)/Contents/Resources
+	cp AppIcon.icns $(APP)/Contents/Resources/
 	codesign --force --sign $(SIGN) $(APP)
 
 install: app
